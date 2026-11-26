@@ -1,0 +1,30 @@
+body{
+    background-image: url(../imagens/as-flores-mais-bonitas-para-decorar-a-casa-ou-jardim.png);
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
+    background-attachment: fixed; 
+    min-height: 100vh;      
+    margin: 0;
+}
+header, footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: #56e876bf;
+    img{
+        height: 150px;
+        align-self: center;
+    }
+    h1{
+        align-self: center;
+        font-size: 65px !important;
+    }
+}
+.card-translucent{
+    background-color: #872e45a1;
+    border: none;
+}
+main{
+    min-height: 70vh;
+}
