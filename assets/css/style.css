@@ -21,10 +21,23 @@ header, footer{
         font-size: 65px !important;
     }
 }
-.card-translucent{
+#form-cadastro{
     background-color: #872e45a1;
     border: none;
+    label{
+        color: white;
+    }
+    h2{
+        color: white;
+    }
 }
 main{
     min-height: 70vh;
+}
+footer{
+    padding-top: 20px;
+}
+a{
+    text-decoration: none;
+    color: white;
 }
