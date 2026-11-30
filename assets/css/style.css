@@ -1,3 +1,7 @@
+@font-face {
+    font-family: 'Merry';
+    src: url(../font/Merriweather/Merriweather-VariableFont_opsz\,wdth\,wght.ttf);
+}
 body{
     background-image: url(../imagens/as-flores-mais-bonitas-para-decorar-a-casa-ou-jardim.png);
     background-size: cover;       
@@ -6,19 +10,20 @@ body{
     background-attachment: fixed; 
     min-height: 100vh;      
     margin: 0;
+    font-family: Merry;
 }
 header, footer{
     display: flex;
     flex-direction: row;
     justify-content: center;
-    background-color: #56e876bf;
+    background-color: #15391de0;
     img{
         height: 150px;
         align-self: center;
     }
     h1{
         align-self: center;
-        font-size: 65px !important;
+        font-size: 47px !important;
     }
 }
 #form-cadastro{
@@ -34,10 +39,26 @@ header, footer{
 main{
     min-height: 70vh;
 }
+button{
+    background-color: #15391de0;
+    border: 2px solid #15391de0;
+    color: #15d840;
+}
+button:hover{
+    color: white;
+    border: 2px solid white;
+}
 footer{
     padding-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
 }
 a{
     text-decoration: none;
     color: white;
+}
+@media screen and (max-width: 768px) {
+    .col-6{
+        width: 100%;
+    }
 }
