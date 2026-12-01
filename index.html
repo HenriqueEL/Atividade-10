@@ -16,9 +16,9 @@
         <h1 class="lg:container animate__animated animate__fadeIn">Flora Vivre</h1>
     </header>
     <main class="container-fluid animate__animated animate__fadeIn">
-        <div id="form-cadastro" class="md:container col-6 card card-body card-translucent shadow-xl">
+        <div id="form-cadastro" class="md:container col-4 card card-body card-translucent shadow-xl">
             <h2>Cadastro:</h2>
-            <form class="sm:container d-flex flex-column flex-wrap row-gap-6">
+            <form class="sm:container d-flex flex-column flex-wrap row-gap-6 justify-content-center">
                 <div class="form-field">
                     <label class="form-label">Nome*</label>
                     <input id="nome" type="text" class="form-control" placeholder="Digite seu nome...">
@@ -35,7 +35,7 @@
                     <label class="form-label">Confirmar Senha</label>
                     <input id="c-senha" type="password" onchange="confirma()" class="form-control" placeholder="Confirme sua senha">
                 </div>
-                <div>
+                <div class="btn">
                     <button type="button" onclick="enviar()" id="btn" class="theme-success btn-subtle">Cadastrar</button>
                 </div>
             </form>
