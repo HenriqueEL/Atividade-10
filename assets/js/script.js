@@ -55,4 +55,9 @@ function enviar(){
     alert('Dados enviados com sucesso!');
 
     localStorage.setItem('dadosUser', JSON.stringify(listaUsuarios));
+
+    document.getElementById('nome').value = ""
+    document.getElementById('email').value = ""
+    document.getElementById('senha').value = ""
+    document.getElementById('c-senha').value = ""
 }
