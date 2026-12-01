@@ -13,7 +13,7 @@ body{
     font-family: Merry;
 }
 header{
-    height: 120px;
+    height: 110px;
 }
 header, footer{
     display: flex;
